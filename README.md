@@ -37,5 +37,5 @@
 
 <img height="52" src="https://mountaintown.neocities.org/stamps/kids/fbwkenny.png" /> <img height="52" src="https://mountaintown.neocities.org/stamps/kids/fbwkenny2.png" /><img height="52" src="https://mountaintown.neocities.org/stamps/ships/kenrietta.png" /> <img height="52" src="https://mountaintown.neocities.org/stamps/kids/fbwkenny3.png" />
 
-  | ${\color{green} friends + all my accs}$ <details><summary> </summary>  friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew) <DIV> ${\color{yellow} IF️️‍‍‍​ UR-MY-OOMF-AND-WANNA-BE-ADDED-DM-OR-MSG-ATA-TO-BE-ADDED }$ <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [mystechaos](https://github.com/MYSTECHAOS) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
+  | ${\color{green} friends + all my accs}$ <details><summary> </summary>  friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew) <DIV> ${\color{yellow} dm-or-msg-on-ata-to-be-added }$ <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [mystechaos](https://github.com/MYSTECHAOS) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
 | -------- |
