@@ -37,3 +37,5 @@
 
 <img height="52" src="https://mountaintown.neocities.org/stamps/kids/fbwkenny.png" /> <img height="52" src="https://mountaintown.neocities.org/stamps/kids/fbwkenny2.png" /><img height="52" src="https://mountaintown.neocities.org/stamps/ships/kenrietta.png" /> <img height="52" src="https://mountaintown.neocities.org/stamps/kids/fbwkenny3.png" />
 
+  | ${\color{green} friends + all my accs}$ <details><summary> </summary> ${\color{yellow} friends <div> [noah](https://github.com/fairypaws) [ale](https://github.com/frontskew)}$  if ur my friend and arent here but wanna be dm or send ata msg <div> my other accs/userclaims <div> [main](https://github.com/limpdeftmet) [mystechaos](https://github.com/MYSTECHAOS) [shrimpo](https://github.com/ST-ANGERR) [damien](https://github.com/THE-SON-OF-SATAN) |
+| -------- |
